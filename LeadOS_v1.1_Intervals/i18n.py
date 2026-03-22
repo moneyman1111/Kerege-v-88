@@ -1,0 +1,42 @@
+TEXTS = {
+    'EN': {
+        'welcome': "Welcome to LeadOS - Universal AI Lead Generation Engine! 🤖\n\nPlease select your language:",
+        'select_spec': "Select up to 5 niches/specializations:",
+
+        'done': "Done ✅",
+        'input_keywords': "Enter target keywords (e.g., React, Python) separated by commas:",
+        'select_platforms': "Select platforms to track:",
+        'portfolio_setup': "Enter your professional bio/portfolio for AI personalization:",
+        'bind_card': "🎉 Setup complete!\n\nTo start your *3-day free trial*, please bind your card via Tribute.\n\n✅ No charges for 3 days\n✅ Cancel anytime\n✅ Instant access to job feeds after binding",
+        'bind_card_btn': "💳 Bind Card & Start Trial",
+        'trial_activated': "🚀 Trial activated! Your 3-day free access has started.\n\nI'll start sending you job opportunities right away!",
+        'upgrade': "⚠️ Subscription Required\n\nPlease bind your card to start a 3-day free trial.",
+        'job_alert': "🚀 New Opportunity: {title}\n💰 Budget: {budget}\n📍 Source: {platform}\n---\n🤖 AI Pitch:\n{pitch}\n---\n",
+        'open_job': "View Opportunity",
+        'pause_btn': "⏸ Pause Bot",
+        'resume_btn': "▶️ Resume Bot",
+        'paused_msg': "⏸ Bot paused.\n\nWe won't track new leads or spend your tokens until you resume.",
+        'resumed_msg': "▶️ Bot resumed!\n\nI'll start tracking new leads for you again.",
+        'trial_limit': "🔒 Trial limit reached (10/10). Your full PRO subscription will start in {hours}h, or activate it now to remove limits.",
+    },
+    'RU': {
+        'welcome': "Добро пожаловать в LeadOS — универсальную систему генерации лидов на базе ИИ! 🤖\n\nПожалуйста, выберите язык:",
+        'select_spec': "Выберите до 5 ниш/специализаций:",
+
+        'done': "Готово ✅",
+        'input_keywords': "Введите ключевые слова для поиска через запятую:",
+        'select_platforms': "Выберите платформы для отслеживания:",
+        'portfolio_setup': "Введите ваше био/портфолио для персонализации ИИ-откликов:",
+        'bind_card': "🎉 Настройка завершена!\n\nДля активации *3-дневного бесплатного пробного периода* привяжите карту через Tribute.\n\n✅ Списаний нет первые 3 дня\n✅ Отмена в любой момент\n✅ Мгновенный доступ к вакансиям после привязки",
+        'bind_card_btn': "💳 Привязать карту и начать триал",
+        'trial_activated': "🚀 Триал активирован! Ваши 3 дня бесплатного доступа начались.\n\nСейчас начну присылать подходящие вакансии!",
+        'upgrade': "⚠️ Требуется подписка\n\nПривяжите карту для активации 3-дневного пробного периода.",
+        'job_alert': "🚀 Новая вакансия: {title}\n💰 Бюджет: {budget}\n📍 Источник: {platform}\n---\n🤖 AI Отклик:\n{pitch}\n---\n",
+        'open_job': "Открыть вакансию",
+        'pause_btn': "⏸ Приостановить бота",
+        'resume_btn': "▶️ Возобновить бота",
+        'paused_msg': "⏸ Бот поставлен на паузу.\n\nМы не будем отслеживать новые вакансии и тратить ваши токены до возобновления.",
+        'resumed_msg': "▶️ Бот возобновлён!\n\nСнова начну отслеживать новые вакансии для вас.",
+        'trial_limit': "🔒 Лимит триала достигнут (10/10). Полный PRO доступ начнётся через {hours}ч, или активируйте сейчас чтобы снять ограничения.",
+    }
+}
